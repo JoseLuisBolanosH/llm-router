@@ -30,3 +30,8 @@ print("Answer:         ", response.choices[0].message.content)
 print("Input tokens:   ", response.usage.prompt_tokens)
 print("Output tokens:  ", response.usage.completion_tokens)
 print(f"Latency:       {elapsed:.1f} s")
+
+usage = response.usage
+price = config["prices"][config["models"]["cheap"]]
+cost = (usage.prompt_tokens * price["input"] + usage.completion_tokens * price["output"]) / 1_000_000
+print(f"Cost:          ${cost:.7f}")

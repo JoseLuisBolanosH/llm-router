@@ -3,3 +3,9 @@ provider:
 
 models:
   cheap: "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+
+prices_checked_on: "2026-12-02"
+prices:
+  "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free":
+    input: 0.0 # USD per million input tokens
+    output: 0.0 # USD per million output tokens
